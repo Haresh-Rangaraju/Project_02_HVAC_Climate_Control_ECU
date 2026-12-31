@@ -81,10 +81,7 @@ separately.
 
 ## 9. Approval Status
 
-Status: Pending user approval.
-
-The project objective and boundaries become
-approved requirements only after Stage 1 approval.
+Status: Approved
 
 ## 10. Change Control
 
@@ -96,3 +93,14 @@ or boundaries must include:
 - Impact on project scope
 - Impact on cost and schedule
 - User approval
+
+## 11. Stage 1 Approval Record
+
+Approval Date: 31 December 2026
+
+Status: Approved.
+
+The project objective, prototype direction, physical
+demonstration requirement, automatic feedback control,
+project boundaries and roadmap compatibility have
+been approved.
