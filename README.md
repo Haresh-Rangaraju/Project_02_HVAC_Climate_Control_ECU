@@ -77,8 +77,7 @@ The project will be developed progressively through:
 8. Assembly, Integration and Testing
 9. Final Validation and Project Closure
 
-## Current Status
+## Development Status
 
-Project definition is awaiting approval.
-No final hardware selection or procurement has
-been completed.
+Stage 1 — Approved
+Stage 2 — Technical Scope and System Architecture
