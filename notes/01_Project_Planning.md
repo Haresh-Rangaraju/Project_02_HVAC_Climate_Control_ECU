@@ -104,3 +104,19 @@ The project objective, prototype direction, physical
 demonstration requirement, automatic feedback control,
 project boundaries and roadmap compatibility have
 been approved.
+
+### Stage 2 — Technical Scope and System Architecture
+
+**Status: Approved**
+
+The technical scope and system architecture have been reviewed and approved.
+
+Approved decisions:
+- Portable insulated demonstration cabin with physical heating, cooling and airflow.
+- Automatic temperature regulation using continuous feedback.
+- Physical temperature setpoint selection.
+- Separate display for temperature indication.
+- Modular sensing, control, driver and actuator subsystems.
+- Architecture designed to accommodate future CAN integration in Projects 3 and 4.
+
+**Next Stage:** Stage 3 — Detailed Hardware Design and Component Selection.
