@@ -14,7 +14,7 @@ observations and project validation notes.
 - Record technical justifications.
 - Distinguish approved decisions from proposals.
 
-## Current Documents
+## Documentation
 
-- Project_Planning.md — Initial project definition
-  and approved project objective.
+- `Project_Planning.md` — Project planning, stage progression and approval status.
+- `System_Architecture.md` — Approved system scope, subsystem architecture, control strategy and future expansion.
